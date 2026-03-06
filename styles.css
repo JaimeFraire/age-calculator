@@ -1,0 +1,27 @@
+main {
+  width: 50%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+form {
+  margin-bottom: 40px;
+  display: flex;
+  gap: 16px;
+}
+
+form div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form div input {
+  width: 100%;
+}
+
+button {
+  width: 100%;
+  height: 32px;
+}
